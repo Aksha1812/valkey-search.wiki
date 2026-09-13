@@ -1,6 +1,6 @@
 # Manually-assigned reviews
 
-_Reviewers added by hand (not by the auto-assign workflow), sorted by priority. Last run: **2026-09-13 12:05 UTC**._
+_Reviewers added by hand (not by the auto-assign workflow), sorted by priority. Last run: **2026-09-13 16:12 UTC**._
 
 [← Back to dashboard](Reviewer-Dashboard)
 
