@@ -1,6 +1,6 @@
 # Reviewer Dashboard
 
-_Auto-updated every ~5 min from open PRs. Last run: **2026-09-16 17:03 UTC**. Open PRs: **10**._
+_Auto-updated every ~5 min from open PRs. Last run: **2026-09-16 20:02 UTC**. Open PRs: **11**._
 
 **Views:** [First-pass reviewers](Reviewer-Dashboard-First-Pass) · [Maintainers](Reviewer-Dashboard-Maintainers) · [Auto-assigned](Reviewer-Dashboard-Auto-Assigned) · [Manually assigned](Reviewer-Dashboard-Manually-Assigned)
 
@@ -18,5 +18,6 @@ _Auto-updated every ~5 min from open PRs. Last run: **2026-09-16 17:03 UTC**. Op
 | [#27](https://github.com/Aksha1812/valkey-search/pull/27) | [Backport] test(pr46): backport change (conflict test) | @Aksha1812 |  | Auto | @shaopen-test-alias · 🤖 auto · Pending | @brennan-test-alias · 🤖 auto · Pending | [ ] | — |
 | [#30](https://github.com/Aksha1812/valkey-search/pull/30) | TEST: PAT ledger e2e | @Aksha1812 |  | — | — | — | [ ] | — |
 | [#31](https://github.com/Aksha1812/valkey-search/pull/31) | DEMO: final auto-reviewer-assignment e2e | @Aksha1812 |  | Auto | @fp-fake-aaa-zzz · 🤖 auto · Pending | @mt-fake-aaa-zzz · 🤖 auto · Pending | [ ] | — |
+| [#35](https://github.com/Aksha1812/valkey-search/pull/35) | Drop index schemas in every database on FLUSHALL | @Aksha1812 |  | Auto | @fp-fake-aaa-zzz · 🤖 auto · Pending | @mt-fake-aaa-zzz · 🤖 auto · Pending | [ ] | — |
 
 <sub>Priority legend: **1** launch blocker · **2–3** nice to have · **4** likely not. Seeded once from the triage doc, maintained here. Pools: 3 first-pass, 2 maintainers.</sub>

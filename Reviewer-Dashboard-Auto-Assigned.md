@@ -1,6 +1,6 @@
 # Auto-assigned reviews
 
-_Every reviewer that the auto-assign workflow picked, sorted by priority. Last run: **2026-09-16 17:03 UTC**._
+_Every reviewer that the auto-assign workflow picked, sorted by priority. Last run: **2026-09-16 20:02 UTC**._
 
 [← Back to dashboard](Reviewer-Dashboard)
 
@@ -24,3 +24,5 @@ _Every reviewer that the auto-assign workflow picked, sorted by priority. Last r
 | [#27](https://github.com/Aksha1812/valkey-search/pull/27) | [Backport] test(pr46): backport change (conflict test) | @Aksha1812 |  | @brennan-test-alias | maintainer | Pending | ☐ |
 | [#31](https://github.com/Aksha1812/valkey-search/pull/31) | DEMO: final auto-reviewer-assignment e2e | @Aksha1812 |  | @fp-fake-aaa-zzz | first-pass | Pending | ☐ |
 | [#31](https://github.com/Aksha1812/valkey-search/pull/31) | DEMO: final auto-reviewer-assignment e2e | @Aksha1812 |  | @mt-fake-aaa-zzz | maintainer | Pending | ☐ |
+| [#35](https://github.com/Aksha1812/valkey-search/pull/35) | Drop index schemas in every database on FLUSHALL | @Aksha1812 |  | @fp-fake-aaa-zzz | first-pass | Pending | ☐ |
+| [#35](https://github.com/Aksha1812/valkey-search/pull/35) | Drop index schemas in every database on FLUSHALL | @Aksha1812 |  | @mt-fake-aaa-zzz | maintainer | Pending | ☐ |

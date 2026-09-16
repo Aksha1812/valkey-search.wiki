@@ -1,14 +1,15 @@
 # Maintainers
 
-_PRs grouped by their maintainer reviewer, sorted by priority. Last run: **2026-09-16 17:03 UTC**._
+_PRs grouped by their maintainer reviewer, sorted by priority. Last run: **2026-09-16 20:02 UTC**._
 
 [← Back to dashboard](Reviewer-Dashboard)
 
-## @mt-fake-aaa-zzz — 1 PR
+## @mt-fake-aaa-zzz — 2 PRs
 
 | PR | Title | Author | Priority | Via | Status | Done | Notes |
 |----|-------|--------|:--------:|:---:|:------:|:----:|-------|
 | [#31](https://github.com/Aksha1812/valkey-search/pull/31) | DEMO: final auto-reviewer-assignment e2e | @Aksha1812 |  | 🤖 auto | Pending | ☐ | — |
+| [#35](https://github.com/Aksha1812/valkey-search/pull/35) | Drop index schemas in every database on FLUSHALL | @Aksha1812 |  | 🤖 auto | Pending | ☐ | — |
 
 ## @brennan-test-alias — 4 PRs
 
