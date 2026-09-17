@@ -1,6 +1,6 @@
 # Auto-assigned reviews
 
-_Every reviewer that the auto-assign workflow picked, sorted by priority. Last run: **2026-09-17 19:15 UTC**._
+_Every reviewer that the auto-assign workflow picked, sorted by priority. Last run: **2026-09-17 22:15 UTC**._
 
 [← Back to dashboard](Reviewer-Dashboard)
 
@@ -26,3 +26,5 @@ _Every reviewer that the auto-assign workflow picked, sorted by priority. Last r
 | [#31](https://github.com/Aksha1812/valkey-search/pull/31) | DEMO: final auto-reviewer-assignment e2e | @Aksha1812 |  | @mt-fake-aaa-zzz | maintainer | Pending | ☐ |
 | [#35](https://github.com/Aksha1812/valkey-search/pull/35) | Drop index schemas in every database on FLUSHALL | @Aksha1812 |  | @fp-fake-aaa-zzz | first-pass | Pending | ☐ |
 | [#35](https://github.com/Aksha1812/valkey-search/pull/35) | Drop index schemas in every database on FLUSHALL | @Aksha1812 |  | @mt-fake-aaa-zzz | maintainer | Pending | ☐ |
+| [#39](https://github.com/Aksha1812/valkey-search/pull/39) | Fix use-after-free of per-key TextIndex on text query reply path | @Aksha1812 |  | @fp-fake-bbb-zzz | first-pass | Pending | ☐ |
+| [#39](https://github.com/Aksha1812/valkey-search/pull/39) | Fix use-after-free of per-key TextIndex on text query reply path | @Aksha1812 |  | @mt-fake-bbb-zzz | maintainer | Pending | ☐ |

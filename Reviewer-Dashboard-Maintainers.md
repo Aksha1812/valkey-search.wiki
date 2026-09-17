@@ -1,6 +1,6 @@
 # Maintainers
 
-_PRs grouped by their maintainer reviewer, sorted by priority. Last run: **2026-09-17 19:15 UTC**._
+_PRs grouped by their maintainer reviewer, sorted by priority. Last run: **2026-09-17 22:15 UTC**._
 
 [← Back to dashboard](Reviewer-Dashboard)
 
@@ -10,6 +10,12 @@ _PRs grouped by their maintainer reviewer, sorted by priority. Last run: **2026-
 |----|-------|--------|:--------:|:---:|:------:|:----:|-------|
 | [#31](https://github.com/Aksha1812/valkey-search/pull/31) | DEMO: final auto-reviewer-assignment e2e | @Aksha1812 |  | 🤖 auto | Pending | ☐ | — |
 | [#35](https://github.com/Aksha1812/valkey-search/pull/35) | Drop index schemas in every database on FLUSHALL | @Aksha1812 |  | 🤖 auto | Pending | ☐ | — |
+
+## @mt-fake-bbb-zzz — 1 PR
+
+| PR | Title | Author | Priority | Via | Status | Done | Notes |
+|----|-------|--------|:--------:|:---:|:------:|:----:|-------|
+| [#39](https://github.com/Aksha1812/valkey-search/pull/39) | Fix use-after-free of per-key TextIndex on text query reply path | @Aksha1812 |  | 🤖 auto | Pending | ☐ | — |
 
 ## @brennan-test-alias — 4 PRs
 
