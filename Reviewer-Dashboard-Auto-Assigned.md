@@ -1,6 +1,6 @@
 # Auto-assigned reviews
 
-_Every reviewer that the auto-assign workflow picked, sorted by priority. Last run: **2026-09-18 19:43 UTC**._
+_Every reviewer that the auto-assign workflow picked, sorted by priority. Last run: **2026-09-18 21:54 UTC**._
 
 [← Back to dashboard](Reviewer-Dashboard)
 
