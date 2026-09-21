@@ -1,6 +1,6 @@
 # Reviewer Dashboard
 
-_Auto-updated every ~5 min from open PRs. Last run: **2026-09-21 06:18 UTC**. Open PRs: **12**._
+_Auto-updated every ~5 min from open PRs. Last run: **2026-09-21 13:01 UTC**. Open PRs: **13**._
 
 **Views:** [First-pass reviewers](Reviewer-Dashboard-First-Pass) · [Maintainers](Reviewer-Dashboard-Maintainers) · [Auto-assigned](Reviewer-Dashboard-Auto-Assigned) · [Manually assigned](Reviewer-Dashboard-Manually-Assigned)
 
@@ -20,5 +20,6 @@ _Auto-updated every ~5 min from open PRs. Last run: **2026-09-21 06:18 UTC**. Op
 | [#31](https://github.com/Aksha1812/valkey-search/pull/31) | DEMO: final auto-reviewer-assignment e2e | @Aksha1812 |  | Auto | @fp-fake-aaa-zzz · 🤖 auto · Pending | @mt-fake-aaa-zzz · 🤖 auto · Pending | [ ] | — |
 | [#35](https://github.com/Aksha1812/valkey-search/pull/35) | Drop index schemas in every database on FLUSHALL | @Aksha1812 |  | Auto | @fp-fake-aaa-zzz · 🤖 auto · Pending | @mt-fake-aaa-zzz · 🤖 auto · Pending | [ ] | — |
 | [#39](https://github.com/Aksha1812/valkey-search/pull/39) | Fix use-after-free of per-key TextIndex on text query reply path | @Aksha1812 |  | Auto | @fp-fake-bbb-zzz · 🤖 auto · Pending | @mt-fake-bbb-zzz · 🤖 auto · Pending | [ ] | — |
+| [#41](https://github.com/Aksha1812/valkey-search/pull/41) | FT.SEARCH: case-fold SORTBY on a bare SORTABLE field _(draft)_ | @Aksha1812 |  | — | — | — | [ ] | — |
 
 <sub>Priority legend: **1** launch blocker · **2–3** nice to have · **4** likely not. Seeded once from the triage doc, maintained here. Pools: 3 first-pass, 2 maintainers.</sub>
