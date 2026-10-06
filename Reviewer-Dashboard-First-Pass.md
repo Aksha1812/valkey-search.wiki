@@ -1,6 +1,6 @@
 # First-pass reviewers
 
-_PRs grouped by their first-pass reviewer, sorted by priority. Last run: **2026-10-05 12:38 UTC**._
+_PRs grouped by their first-pass reviewer, sorted by priority. Last run: **2026-10-06 01:32 UTC**._
 
 [← Back to dashboard](Reviewer-Dashboard)
 
